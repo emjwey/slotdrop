@@ -1,0 +1,66 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --swatch--brand: #6d49b9;
+  --swatch--brand-text: white;
+
+  --swatch--brand-error: #ff6161;
+  --swatch--brand-error-text: white;
+
+  --swatch--dark-600: #212121;
+  --swatch--dark-500: #292929;
+  --swatch--dark-400: #3b3b3b;
+
+  --swatch--light-100: white;
+
+  --radius--main: 0.25rem;
+  --border-width--main: 1px;
+  --border-color: rgba(255, 255, 255, 0.13);
+}
+
+button {
+  padding: 0;
+  background-color: transparent;
+  color: inherit;
+  appearance: none;
+  border-style: none;
+  cursor: pointer;
+}
+
+body {
+  margin: 0;
+  background: var(--swatch--dark-500);
+  color: var(--swatch--light-100);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+}
+.button-list {
+  display: flex;
+  flex-direction: column;
+}
+.add-button {
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 0.5em;
+  text-align: left;
+  font-size: 0.71875rem;
+}
+.add-button:hover {
+  background-color: var(--swatch--dark-400);
+}
+.add-button svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.add-button path {
+  fill: currentColor;
+}
+.add-button .title {
+  opacity: 0.67;
+}
